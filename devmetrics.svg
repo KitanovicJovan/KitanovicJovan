@@ -87,29 +87,29 @@
     <tspan class="stat-value" style="font-size: 13px; font-weight:600;">32</tspan>
     <tspan class="stat-label"> commits this week</tspan>
   </text>
-      <rect x="24" y="192" width="230.15384615384616" height="8" fill="#3178c6" rx="1" />
-      <rect x="254.15384615384616" y="192" width="230.15384615384616" height="8" fill="#563d7c" rx="1" />
-      <rect x="484.3076923076923" y="192" width="76.71794871794872" height="8" fill="#f1e05a" rx="1" />
-      <rect x="561.025641025641" y="192" width="76.71794871794872" height="8" fill="#e34c26" rx="1" />
+      <rect x="24" y="192" width="230.15384615384616" height="8" fill="#563d7c" rx="1" />
+      <rect x="254.15384615384616" y="192" width="230.15384615384616" height="8" fill="#3178c6" rx="1" />
+      <rect x="484.3076923076923" y="192" width="76.71794871794872" height="8" fill="#e34c26" rx="1" />
+      <rect x="561.025641025641" y="192" width="76.71794871794872" height="8" fill="#f1e05a" rx="1" />
       <rect x="637.7435897435897" y="192" width="57.53846153846154" height="8" fill="#3572A5" rx="1" />
       <rect x="695.2820512820513" y="192" width="38.35897435897436" height="8" fill="#b07219" rx="1" />
       <rect x="733.6410256410256" y="192" width="19.17948717948718" height="8" fill="#4F5D95" rx="1" />
       <rect x="752.8205128205128" y="192" width="19.17948717948718" height="8" fill="#ff5a03" rx="1" />
-      <circle class="lang-dot" cx="40" cy="217" fill="#3178c6" />
+      <circle class="lang-dot" cx="40" cy="217" fill="#563d7c" />
       <text class="lang-label" x="50" y="220">
-        TypeScript 31%
-      </text>
-      <circle class="lang-dot" cx="200" cy="217" fill="#563d7c" />
-      <text class="lang-label" x="210" y="220">
         CSS 31%
       </text>
-      <circle class="lang-dot" cx="360" cy="217" fill="#f1e05a" />
-      <text class="lang-label" x="370" y="220">
-        JavaScript 10%
+      <circle class="lang-dot" cx="200" cy="217" fill="#3178c6" />
+      <text class="lang-label" x="210" y="220">
+        TypeScript 31%
       </text>
-      <circle class="lang-dot" cx="520" cy="217" fill="#e34c26" />
-      <text class="lang-label" x="530" y="220">
+      <circle class="lang-dot" cx="360" cy="217" fill="#e34c26" />
+      <text class="lang-label" x="370" y="220">
         HTML 10%
+      </text>
+      <circle class="lang-dot" cx="520" cy="217" fill="#f1e05a" />
+      <text class="lang-label" x="530" y="220">
+        JavaScript 10%
       </text>
       <circle class="lang-dot" cx="680" cy="217" fill="#3572A5" />
       <text class="lang-label" x="690" y="220">
@@ -134,12 +134,6 @@
     </text>
     <rect x="24" y="300" width="0" height="8" rx="1" fill="#238636" />
     <rect x="24" y="300" width="748" height="8" rx="1" fill="#da3633" />
-    <text class="stat-label" x="24" y="334">
-      Pull requests ( 0 open · 19 merged · 0 closed )
-    </text>
-    <rect x="24" y="342" width="0" height="8" rx="1" fill="#238636" />
-    <rect x="24" y="342" width="748" height="8" rx="1" fill="#8957e5" />
-    <rect x="772" y="342" width="0" height="8" rx="1" fill="#da3633" />
 
   <text class="footer"
       x="400"
