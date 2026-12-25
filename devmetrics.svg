@@ -87,10 +87,10 @@
       <rect x="248.4" y="192" width="187" height="8" fill="#563d7c" rx="1" />
       <rect x="435.4" y="192" width="112.2" height="8" fill="#e34c26" rx="1" />
       <rect x="547.6" y="192" width="74.8" height="8" fill="#f1e05a" rx="1" />
-      <rect x="622.4" y="192" width="37.4" height="8" fill="#ff5a03" rx="1" />
-      <rect x="659.8" y="192" width="37.4" height="8" fill="#3572A5" rx="1" />
-      <rect x="697.1999999999999" y="192" width="37.4" height="8" fill="#4F5D95" rx="1" />
-      <rect x="734.5999999999999" y="192" width="37.4" height="8" fill="#b07219" rx="1" />
+      <rect x="622.4" y="192" width="37.4" height="8" fill="#4F5D95" rx="1" />
+      <rect x="659.8" y="192" width="37.4" height="8" fill="#b07219" rx="1" />
+      <rect x="697.1999999999999" y="192" width="37.4" height="8" fill="#ff5a03" rx="1" />
+      <rect x="734.5999999999999" y="192" width="37.4" height="8" fill="#3572A5" rx="1" />
       <circle class="lang-dot" cx="40" cy="217" fill="#3178c6" />
       <text class="lang-label" x="50" y="220">
         TypeScript 30%
@@ -107,21 +107,21 @@
       <text class="lang-label" x="530" y="220">
         JavaScript 10%
       </text>
-      <circle class="lang-dot" cx="680" cy="217" fill="#ff5a03" />
+      <circle class="lang-dot" cx="680" cy="217" fill="#4F5D95" />
       <text class="lang-label" x="690" y="220">
-        Astro 5%
-      </text>
-      <circle class="lang-dot" cx="40" cy="237" fill="#3572A5" />
-      <text class="lang-label" x="50" y="240">
-        Python 5%
-      </text>
-      <circle class="lang-dot" cx="200" cy="237" fill="#4F5D95" />
-      <text class="lang-label" x="210" y="240">
         PHP 5%
       </text>
-      <circle class="lang-dot" cx="360" cy="237" fill="#b07219" />
-      <text class="lang-label" x="370" y="240">
+      <circle class="lang-dot" cx="40" cy="237" fill="#b07219" />
+      <text class="lang-label" x="50" y="240">
         Java 5%
+      </text>
+      <circle class="lang-dot" cx="200" cy="237" fill="#ff5a03" />
+      <text class="lang-label" x="210" y="240">
+        Astro 5%
+      </text>
+      <circle class="lang-dot" cx="360" cy="237" fill="#3572A5" />
+      <text class="lang-label" x="370" y="240">
+        Python 5%
       </text>
 
   <text class="subtitle" x="24" y="266" style="fill: #e6edf3;">Issues &amp; pull requests</text>
